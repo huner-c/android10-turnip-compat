@@ -1,0 +1,51 @@
+# Third-party notices
+
+## Android Open Source Project / Bionic
+
+`compat/threads_compat.c` adapts Bionic's pre-API-30 C11 thread wrappers and LP64
+pthread types. Its original 2019 AOSP copyright and BSD 2-Clause terms are
+preserved in the file and in `licenses/AOSP-BSD-2-Clause.txt`.
+The 2008 AOSP pthread-type header notice is additionally reproduced in
+`licenses/AOSP-pthread-types-BSD-2-Clause.txt`.
+
+Pinned sources:
+
+- https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/bits/threads_inlines.h
+- https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/bits/pthread_types.h
+- https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/threads.h
+
+## Mesa / Freedreno / Turnip
+
+The generated driver ZIP includes an unmodified `libvulkan_freedreno.so` from:
+
+- Distributor: The412Banner / Banners-Turnip
+- Release: `v26.3.0-20261012-r2`
+- Release page: https://github.com/The412Banner/Banners-Turnip/releases/tag/v26.3.0-20261012-r2
+- Upstream archive SHA-256: `bb1b2c51e6446cf428d70255d037be169ac68108c00af33aa1ba7ece711f8336`
+- Driver SHA-256: `9a991d9817e3abd3dbf5a4ee065615c0be62d34f13c1c5b0a74c86438673f1a1`
+- Mesa source revision: `a0ff50acf0e1d152f54949490fa41558d2e0f7a4`
+- Source: https://gitlab.freedesktop.org/mesa/mesa/-/tree/a0ff50acf0e1d152f54949490fa41558d2e0f7a4
+- Upstream build repository: https://github.com/The412Banner/Banners-Turnip
+
+Mesa contains components under several licenses. The pinned upstream license
+overview and complete top-level `licenses/` text collection are reproduced in
+`licenses/mesa/`. Individual source-file license identifiers and copyright
+notices govern their respective components; including this collection does not
+mean every Mesa component or license is present in this particular binary.
+The compatibility project's BSD license does not relicense the Mesa driver.
+
+Turnip's `src/freedreno/vulkan/tu_device.cc`, for example, retains MIT-licensed
+copyrights for Red Hat (2016), Bas Nieuwenhuizen (2016), and Intel Corporation
+(2015), and acknowledges its basis in the ANV driver. Additional upstream
+copyright holders and notices are preserved in the pinned source tree.
+
+## DroidDeck provenance
+
+The driver was originally encountered in DroidDeck's bundled A6xx package.
+DroidDeck itself is distributed separately under GPL-3.0; this repository does
+not distribute its APK or application source. This compatibility wrapper is
+separate from DroidDeck's Quest adapter. No `libquest_turnip.so` or Quest adapter
+implementation is included in this package.
+
+`SOURCE.txt` in generated packages records the direct Banners/Mesa provenance.
+Android's device-specific `libc.so` is not distributed.

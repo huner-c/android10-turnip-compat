@@ -1,0 +1,9 @@
+{
+  "upstreamUrl": "https://github.com/The412Banner/Banners-Turnip/releases/download/v26.3.0-20261012-r2/Turnip-v26.3.0-20261012-r2.zip",
+  "upstreamArchiveSha256": "bb1b2c51e6446cf428d70255d037be169ac68108c00af33aa1ba7ece711f8336",
+  "mesaRevision": "a0ff50acf0e1d152f54949490fa41558d2e0f7a4",
+  "driverSha256": "9a991d9817e3abd3dbf5a4ee065615c0be62d34f13c1c5b0a74c86438673f1a1",
+  "testedWrapperSha256": "acf40270b9cee37838f9fc2bf39fc4d44bdab3fabb41f0836b4c3ccf01a544e4",
+  "threadsSourceSha256": "75e1e59dbee672945043abbe5b0ba8c50f194277a76f99a827b3c402db544070",
+  "testedLibcAbiReferenceSha256": "499fd4a61eef72415f13ba162582a7c798be7f3f421d15216c51ba97c6b25a49"
+}

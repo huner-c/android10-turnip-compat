@@ -1,0 +1,4 @@
+LIBC_R {
+    global: call_once; mtx_*; cnd_*; thrd_*;
+    local: *;
+};
