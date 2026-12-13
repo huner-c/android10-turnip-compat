@@ -14,7 +14,16 @@ Pinned sources:
 - https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/bits/pthread_types.h
 - https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/threads.h
 
-## Mesa / Freedreno / Turnip
+## Turnip 27 experimental beta
+
+The experimental ZIP includes the unchanged Android binary from
+[DD-Turnip-Emu-v1.5.0](https://github.com/Droid-Deck/Drivers/releases/tag/DD-Turnip-v1.5.0).
+The upstream NOTICE and LICENSES directory are included. DroidDeck distributes
+the patched driver under GPLv3. Mesa retains its component licenses.
+The beta release includes the corresponding upstream source archive
+`DD-Turnip-v1.5.0-source.tar.xz`. See [the build notes](docs/TURNIP27.md).
+
+## Mesa / Freedreno / Turnip 26.3
 
 The generated driver ZIP includes an unmodified `libvulkan_freedreno.so` from:
 

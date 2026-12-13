@@ -108,7 +108,7 @@ def main():
     work = (ROOT / ".build").resolve()
     work.mkdir(parents=True, exist_ok=True)
     if args.download_upstream:
-        request = urllib.request.Request(PINS["upstreamUrl"], headers={"User-Agent": "droiddeck-android10-turnip-compat"})
+        request = urllib.request.Request(PINS["upstreamUrl"], headers={"User-Agent": "android10-turnip-compat"})
         with urllib.request.urlopen(request, timeout=60) as response:
             upstream = response.read(32 * 1024 * 1024 + 1)
     else:

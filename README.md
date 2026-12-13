@@ -1,4 +1,10 @@
-# DroidDeck Android 10 Turnip compatibility
+# Android 10 Turnip Compatibility
+
+> **[Turnip 27 experimental beta](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.1.0-beta.1) — untested on any device.**
+> No Android 10 load test, Winlator or DroidDeck run, or FPS comparison has
+> been performed with this package. Keep your working driver available.
+> See [testing and rollback instructions](docs/TURNIP27.md).
+> All device results and installation steps below refer to **Turnip 26.3**.
 
 A small C11-to-pthread compatibility layer that fixed an Android Turnip driver
 load failure on an **LG G7 running Android 10, Snapdragon 845 / Adreno 630**.
@@ -13,8 +19,8 @@ or establish support for every Snapdragon 845 phone or PC game.
 
 ## Download and install
 
-1. Download **[LG-G7-Android10-Turnip-26.3.0-compat.zip](https://github.com/huner-c/droiddeck-android10-turnip-compat/releases/download/v1.0.0/LG-G7-Android10-Turnip-26.3.0-compat.zip)**
-   from the [releases page](https://github.com/huner-c/droiddeck-android10-turnip-compat/releases).
+1. Download **[LG-G7-Android10-Turnip-26.3.0-compat.zip](https://github.com/huner-c/android10-turnip-compat/releases/download/v1.0.0/LG-G7-Android10-Turnip-26.3.0-compat.zip)**
+   from the [releases page](https://github.com/huner-c/android10-turnip-compat/releases).
    Download the driver ZIP asset, rather than GitHub's automatic source archive.
    A `SHA256SUMS.txt` file is provided beside it.
 2. In DroidDeck, open **Components → GPU drivers → Mix and match**.
