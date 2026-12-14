@@ -1,5 +1,9 @@
 # Android 10 Turnip Compatibility
 
+> **[Experimental driver pack v1.2.0-beta.1](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.2.0-beta.1)**
+> TurnipZ 0.5.0, StevenMXZ R4 and R4 Unified for Android 10. All three packages
+> are untested on hardware. [Download and test instructions](docs/DRIVER-PACK.md).
+
 > **[Turnip 27 experimental beta](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.1.0-beta.1) — untested on any device.**
 > No Android 10 load test, Winlator or DroidDeck run, or FPS comparison has
 > been performed with this package. Keep your working driver available.
