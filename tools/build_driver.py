@@ -39,9 +39,9 @@ def build_wrapper(args, work):
 
 def package(driver, wrapper, build):
     meta = {
-        "schemaVersion": 1, "name": "LG G7 Android 10 Turnip 26.3.0 compat",
+        "schemaVersion": 1, "name": "Android 10 Turnip 26.3.0 compat",
         "description": "Pinned A6xx Turnip with Android 10 C11 compatibility. Android display driver only.",
-        "author": "huner-c; Mesa/Banners and AOSP contributors", "packageVersion": "1.0.0",
+        "author": "huner-c; Mesa/Banners and AOSP contributors", "packageVersion": "1.2.0",
         "vendor": "Mesa", "driverVersion": "Mesa 26.3.0 + Android 10 C11",
         "minApi": 29, "libraryName": WRAPPER,
     }
@@ -51,7 +51,7 @@ def package(driver, wrapper, build):
         "mesaRevision": PINS["mesaRevision"],
         "wrapperMatchesPhoneTestedBinary": sha256(wrapper) == PINS["testedWrapperSha256"],
         "scope": "Android display driver; Linux runtime driver unchanged",
-        "validation": "See docs/TESTING.md; phone tests dated 2026-11-15. No verified level gameplay.",
+        "validation": "See docs/TESTING.md for LG G7 and community LG V40 Android 10 test results.",
         "build": build,
     }
     notice = (

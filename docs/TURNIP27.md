@@ -9,8 +9,9 @@ may still prevent loading. This package contains no Linux driver.
 
 Download `Turnip-27.0.0-devel-Android10-experimental-1.zip` from the
 [beta release](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.1.0-beta.1).
-The source archives are for developers. For the previously tested LG G7
-package, see [v1.0.0](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.0.0).
+The source archives are for developers. For tested Android 10 builds, see the
+[v1.2.0 driver pack](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.2.0)
+(recommended) or the [v1.0.0 Turnip 26.3.0 baseline](https://github.com/huner-c/android10-turnip-compat/releases/tag/v1.0.0).
 
 ## Compare with 26.3
 

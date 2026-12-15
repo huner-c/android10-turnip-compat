@@ -14,6 +14,21 @@ Pinned sources:
 - https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/bits/pthread_types.h
 - https://android.googlesource.com/platform/bionic/+/android-11.0.0_r1/libc/include/threads.h
 
+## Turnip 27 / TurnipZ Driver Pack (`v1.2.0`)
+
+The `v1.2.0` driver pack packages unmodified upstream Android binaries from two
+upstream projects alongside `prebuilt/libdd_turnip_android10.so`:
+
+- **StevenMXZ Turnip v27.0.0-R4 & R4 Unified** (`v27-r4`):
+  - Release: https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v27-r4
+  - Build scripts and patches license: GPL-3.0 (`docs/driver-licenses/StevenMXZ-GPL-3.0.txt`)
+  - Upstream build scripts revision: `bd4d551b3bc41a97efe6f54c8314678f3ed32540`
+  - Mesa source mirror revision: `da3f9ea9b11fc3cf1967a4893a6a78d284652d52`
+  - Corresponding source archives (`Mesa-da3f9ea9b1.tar.gz` and `R4-build-bd4d551b3b.tar.gz`) are attached to the `v1.2.0` release.
+- **AlexSanz0902 TurnipZ v0.5.0**:
+  - Release: https://github.com/AlexSanz0902/turnip-sd865-z/releases/tag/v0.5.0
+  - License: MIT, copyright 2026 Charlie Sánz (`docs/driver-licenses/TurnipZ-MIT.txt`)
+
 ## Turnip 27 experimental beta
 
 The experimental ZIP includes the unchanged Android binary from

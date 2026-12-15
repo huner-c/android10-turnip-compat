@@ -8,8 +8,8 @@ tested wrapper. Native compilation additionally requires Zig and LLD.
 From the repository root:
 
 ```sh
-python tools/build_driver.py --download-upstream --output dist/LG-G7-Android10-Turnip-26.3.0-compat.zip
-python tools/verify_package.py dist/LG-G7-Android10-Turnip-26.3.0-compat.zip --require-tested-binaries
+python tools/build_driver.py --download-upstream --output dist/Android10-Turnip-26.3.0-compat.zip
+python tools/verify_package.py dist/Android10-Turnip-26.3.0-compat.zip --require-tested-binaries
 ```
 
 The downloader accepts only the release pinned in `driver.json`, verifies its
@@ -27,6 +27,19 @@ The verifier checks the pinned driver and source hashes, optional exact wrapper
 hash, AArch64 shared-library format, wrapper dependencies, C11 import coverage,
 `LIBC_R` symbol versions, metadata, license/source inclusion, and absence of
 extra shared libraries such as a device libc. It does not emulate Android.
+
+## Package the Turnip 27 / TurnipZ driver pack (`v1.2.0`)
+
+Download the three pinned upstream ZIPs (`TurnipZ-0.5.0.zip`, `Turnip_v27.0.0-R4.zip`,
+`Turnip_v27.0.0-R4-Unified.zip`) into a single input directory, then run:
+
+```sh
+python tools/build_driver_pack.py INPUT_DIRECTORY --output dist/v1.2.0
+```
+
+This verifies the upstream archive SHA-256 hashes, confirms the 14 `LIBC_R` C11
+imports match `prebuilt/libdd_turnip_android10.so`, and writes the three
+Android 10 ZIPs plus `SHA256SUMS.txt`.
 
 ## Compile the wrapper from source
 
